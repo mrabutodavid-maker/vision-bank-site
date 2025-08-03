@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome to Vision Bank</title>
+  <style>
+    :root {
+      --bg: #1c1c2e;
+      --text: #f3f4f6;
+      --accent: #3b82f6;
+      --highlight: #f59e0b;
+      --card-bg: #2a2a40;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--accent);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #fff;
+      font-size: 2rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: var(--card-bg);
+      padding: 0.5rem;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin: 0.5rem 1rem;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: var(--highlight);
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--highlight);
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .card {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Vision Bank</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="login.html">Online Banking</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="contact.html">Contact</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Your Vision. Our Future.</h2>
+    <p>Vision Bank is committed to providing secure, innovative, and accessible banking solutions tailored to your lifestyle. Join thousands of customers already enjoying mobile banking, instant transfers, and personalized financial growth.</p>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>Mobile Banking</h3>
+      <p>Access your account anytime, anywhere with our powerful mobile app.</p>
+    </div>
+    <div class="card">
+      <h3>Instant Transfers</h3>
+      <p>Send and receive money across the globe instantly and securely.</p>
+    </div>
+    <div class="card">
+      <h3>Smart Savings</h3>
+      <p>Grow your wealth with our high-interest savings plans and tips.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Vision Bank. All rights reserved.
+  </footer>
+</body>
+</html>
